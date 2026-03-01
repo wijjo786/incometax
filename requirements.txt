@@ -1,0 +1,20 @@
+# ─────────────────────────────────────────────
+# PIT Reform Optimization Engine
+# Requirements
+# ─────────────────────────────────────────────
+
+# Web UI
+streamlit>=1.32.0
+
+# Data manipulation
+pandas>=2.0.0
+numpy>=1.26.0
+
+# Visualisation (used via src/viz.py for all charts)
+plotly>=5.20.0
+
+# Numerical optimisation (likely used in src/solver.py)
+scipy>=1.12.0
+
+# Excel / data I/O support (common for slab & grid data loading)
+openpyxl>=3.1.0
